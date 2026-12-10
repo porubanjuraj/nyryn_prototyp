@@ -15,7 +15,8 @@ const px2rem = {
 };
 
 export default defineConfig({
-  base: "./",
+  // GitHub Pages serves the site from /<repo>/; the deploy workflow sets BASE_PATH
+  base: process.env.BASE_PATH || "/",
   css: { postcss: { plugins: [px2rem as any] } },
   server: { port: 5190, host: true },
   build: { target: "es2020", assetsInlineLimit: 0 },

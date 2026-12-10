@@ -44,15 +44,16 @@ export function initHero() {
 
   const mobile = matchMedia("(max-width: 1023.98px)").matches;
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const B = import.meta.env.BASE_URL;   // "/" locally, "/<repo>/" on GitHub Pages
   const cfg: Cfg = mobile
-    ? { dir: "/hero-m/", name: i => "m-hero-" + String(i).padStart(3, "0"), last: "m-hero-122-bez-ruk", FW: 720, FH: 1280, N: 121, still: "/hero-m/screen-m.webp", cover: true, radius0: 10 }
-    : { dir: "/hero/", name: i => "hero-" + String(i).padStart(3, "0"), last: "hero-122-tablet", FW: 1756, FH: 1176, N: 121, still: "/hero/story-ui-2x.png", cover: false, radius0: 10 };
+    ? { dir: B + "hero-m/", name: i => "m-hero-" + String(i).padStart(3, "0"), last: "m-hero-122-bez-ruk", FW: 720, FH: 1280, N: 121, still: B + "hero-m/screen-m.webp", cover: true, radius0: 10 }
+    : { dir: B + "hero/", name: i => "hero-" + String(i).padStart(3, "0"), last: "hero-122-tablet", FW: 1756, FH: 1176, N: 121, still: B + "hero/story-ui-2x.png", cover: false, radius0: 10 };
   flyScreen.style.backgroundImage = `url("${cfg.still}")`;
   new Image().src = cfg.still;   // preload, so the flying screen is never blank
   if (mobile) flyScreen.style.backgroundPosition = "50% 100%";
   // mobile: the screen baked into the video is cropped too tightly, so the Story card's first screen is drawn
   // onto the tablet (two affine triangles per frame, from corners.json) once the tablet faces the camera
-  const scr = mobile ? Object.assign(new Image(), { src: "/hero-m/screen-m-r.webp" }) : null;
+  const scr = mobile ? Object.assign(new Image(), { src: B + "hero-m/screen-m-r.webp" }) : null;
 
   // Reduced motion: final state, no sequence, no fly.
   if (reduce) { hero.classList.add("is-static"); return; }
