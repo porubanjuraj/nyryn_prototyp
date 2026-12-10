@@ -1,0 +1,72 @@
+/* NYRYN tokens, mirrored from Figma variables (Primitives → Color / Typography / Spacing).
+ * Values are Figma px; vite.config.ts converts px → rem. */
+:root {
+  /* Primitives */
+  --ink: #1a1e31;
+  --mist: #f3f6fa;
+  --paper: #ffffff;
+  --muted: #e9eaee;
+  --um-base: #f3f4ff; --um-pale: #c9ccff; --um-mid: #7b6bff; --um-accent: #4b3be0;
+  --vi-base: #f7f2ff; --vi-pale: #e3ccff; --vi-mid: #a970f0; --vi-accent: #6e24b4;
+  --te-base: #eef9f8; --te-pale: #bfe9e4; --te-mid: #3fb5ad; --te-accent: #07767a;
+  --um-glow: #7b6bff73; --vi-glow: #a970f073; --te-glow: #3fb5ad66; --light: #ffffff59;
+
+  /* Semantic (Light) */
+  --bg-page: var(--paper);
+  --bg-subtle: var(--mist);
+  --surface: var(--paper);
+  --surface-subtle: var(--mist);
+  --surface-muted: var(--muted);
+  --surface-inverse: var(--ink);
+  --text: var(--ink);
+  --text-inverse: var(--paper);
+  --text-accent: var(--um-accent);
+  --border: #4b3be026;            /* border/default = ultramarine accent @ 15 % */
+  --action: var(--um-accent);
+  --action-hover-grad: var(--um-mid);
+  --action-hover: var(--ink);      /* primary hover: ink on light, white on dark */
+  --on-primary: var(--paper);
+
+  /* Typography */
+  --font-heading: "Jokker", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --fs-display: 144px;
+  --fs-h-xl: 80px; --fs-h-l: 56px; --fs-h-m: 40px; --fs-h-s: 28px;
+  --fs-label-l: 18px; --fs-label-m: 16px;
+  --fs-body-l: 18px; --fs-body-m: 16px; --fs-body-s: 14px;
+
+  /* Effects */
+  --glow-um: inset 0 2px 4px var(--light), 0 0 6px var(--um-glow);
+  --glow-vi: inset 0 2px 4px var(--light), 0 0 6px var(--vi-glow);
+  --glow-te: inset 0 2px 4px var(--light), 0 0 6px var(--te-glow);
+  --halo-um: 0 0 12px var(--um-glow);
+  --halo-vi: 0 0 12px var(--vi-glow);
+  --halo-te: 0 0 12px var(--te-glow);
+  --chip-shadow: 0 12px 16px #332e801f;
+  --grad-primary: linear-gradient(173deg, var(--um-mid) 2.94%, var(--um-accent) 87.33%);
+
+  /* Motion */
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ease-io: cubic-bezier(.65, 0, .35, 1);
+  --dur: .8s;
+}
+
+/* Typography · Mobile mode (< 1024) */
+@media (max-width: 1023.98px) {
+  :root {
+    --fs-display: 72px;
+    --fs-h-xl: 48px; --fs-h-l: 40px; --fs-h-m: 32px; --fs-h-s: 24px;
+    --fs-label-l: 16px; --fs-label-m: 14px;
+    --fs-body-l: 16px;
+  }
+}
+
+/* Color mode Dark (AI Assistant, footer, "Nyryn never does") */
+.dark {
+  --text: var(--paper);
+  --text-inverse: var(--ink);
+  --surface: var(--paper);
+  --border: #ffffff33;
+  --action-hover: var(--paper);
+  color: var(--text);
+}

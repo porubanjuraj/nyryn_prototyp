@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NYRYN – A new way to sell real estate</title>
+  <meta name="description" content="Get pre-decided buyers from all over the world and learn what they want before they call. Nyryn is the leading e-commerce platform for off-plan real estate.">
+  <meta name="theme-color" content="#F3F6FA">
+  <!-- TODO (Juraj): favicon + OG image files -->
+  <link rel="preload" href="/fonts/JokkerVF-TRIAL.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/fonts/Inter-V.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/hero/hero-001.webp" as="image" media="(min-width: 1024px)">
+  <link rel="preload" href="/hero-m/m-hero-001.webp" as="image" media="(max-width: 1023.98px)">
+  <script>
+    document.documentElement.style.setProperty("--vw", document.documentElement.clientWidth + "px");
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion");
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ================= Header (Figma 119:995) ================= -->
+<header class="header" id="header">
+  <div class="header__in">
+    <a class="header__logo logo" href="#" aria-label="NYRYN home"></a>
+    <nav class="header__nav" aria-label="Main">
+      <a class="navlink" href="#">Platform</a>
+      <a class="navlink" href="#">Teams</a>
+      <a class="navlink" href="#">How it works</a>
+      <a class="navlink" href="#">About</a>
+      <a class="navlink" href="#">Projects</a>
+      <a class="navlink" href="#">News</a>
+    </nav>
+    <div class="header__end">
+      <a class="header__lang body-compact" href="#" lang="en">EN</a>
+      <a class="btn btn--secondary header__cta" href="#">Get a quote</a>
+      <button class="header__menu" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= Hero (Figma 110:87291, mobile 223:3181) ================= -->
+<section class="hero" id="hero" aria-label="Intro">
+  <div class="hero__stage">
+    <div class="hero__shader" aria-hidden="true"><canvas data-compound="hero"></canvas></div>
+    <div class="hero__man" aria-hidden="true">
+      <img class="hero__poster" src="/hero/hero-001.webp" alt="" width="1756" height="1176" fetchpriority="high">
+      <img class="hero__poster-m" src="/hero-m/m-hero-001.webp" alt="" width="720" height="1280">
+      <canvas class="hero__seq"></canvas>
+    </div>
+    <div class="hero__chip" aria-hidden="true">
+      <span class="adpill"><img src="/img/hero/skypark-thumb.webp" alt="" width="26" height="26"><span>Sponsored · Skypark, Bratislava</span></span>
+      <span class="hero__time"><span class="dot dot--um"></span><span class="label-m">11:04 p.m.</span><span class="body-s o55">London</span></span>
+    </div>
+    <div class="hero__content">
+      <div class="hero__top">
+        <h1 class="h-xl hero__title">A new way <br>to sell real estate</h1>
+        <div class="hero__lead">
+          <p class="body-m o70 hero__text">Get pre-decided buyers from all over the world and learn what they want before they call. Nyryn is the leading e-commerce platform for off-plan real estate.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#">Get a quote</a>
+            <a class="btn btn--secondary" href="#">Explore features</a>
+          </div>
+        </div>
+      </div>
+      <dl class="hero__stats">
+        <div class="hero__stat"><dt class="h-l">2×</dt><dd class="body-m o70">More engagement</dd></div>
+        <div class="hero__stat"><dt class="h-l">86</dt><dd class="body-m o70">Projects live</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Anywhere 24/7 · Story (Figma 110:87333, steps 110:88895, mobile 160:1324) ================= -->
+<section class="story" id="story" aria-labelledby="story-title">
+  <div class="story__pin">
+   <div class="story__sticky">
+    <h2 class="h-l story__title" id="story-title">Sell anywhere, <br>around the clock</h2>
+    <div class="story__row">
+      <div class="story__side reveal-late">
+        <div class="timechip">
+          <img class="timechip__point" src="/img/active-point.svg" alt="" width="40" height="40">
+          <span class="label-m timechip__time" aria-live="polite">11:04 p.m.</span>
+          <span class="timechip__bar"><span class="timechip__fill"></span></span>
+          <span class="timechip__end"></span>
+        </div>
+        <div class="story__texts">
+          <div class="story__text is-active" data-step="0">
+            <h3 class="h-m">One tap, straight<br class="br-d"> to the right room</h3>
+            <p class="body-m o70">A buyer in London taps your ad and lands straight in the kids' room of a Bratislava apartment. <br>No contact form, no waiting for opening hours.</p>
+          </div>
+          <div class="story__text" data-step="1">
+            <h3 class="h-m">The whole project, and the real view</h3>
+            <p class="body-m o70">Outside, the building turns with a swipe and the neighborhood appears as it will be. Back inside, the buyer stops at the window: the real view from the ninth floor.</p>
+          </div>
+          <div class="story__text" data-step="2">
+            <h3 class="h-m">Ask the AI,<br class="br-d"> then make it yours</h3>
+            <p class="body-m o70">Ask in any language: “Make it lighter, add a corner sofa.” The AI restyles the room, every piece can be swapped, and the cart price updates.</p>
+          </div>
+          <div class="story__text" data-step="3">
+            <h3 class="h-m">Booked at midnight, warm by morning</h3>
+            <p class="body-m o70">The family tours it together, each on their own phone, then books a call. By morning your team sees saved apartments, finishes and every question.</p>
+          </div>
+        </div>
+        <a class="btn btn--secondary story__btn" href="#">Explore platform</a>
+      </div>
+
+      <div class="story__dots" aria-hidden="true"><span class="is-active"></span><span></span><span></span><span></span></div>
+      <div class="story__card" id="story-card" aria-hidden="true">
+        <!-- storyboard keyframes (Figma 138:1065 desktop, 160:1334 mobile): 2 + 3 + 2 + 3 frames, one per scroll beat.
+             Desktop: clean photo + live HTML UI (.sui) that plays when the frame comes in; mobile: baked stills for now. -->
+        <div class="kf" data-f="0">
+          <div class="kf__cam"><picture><source media="(max-width: 1023.98px)" srcset="/img/story/bg/m1k1.webp"><img src="/img/story/bg/s1k1.webp" alt="" width="1362" height="928"></picture>
+            <img class="su-s su-apt" src="/img/story/ui/apt-s1.svg" alt="" style="left:18.8931rem;top:13.6875rem;width:2.8256rem;height:1.4688rem"></div>
+          <div class="sui-m">
+            <div class="su-ad su-ad--m" style="left:1rem;bottom:1rem;width:19.25rem">
+              <span class="su-chip su-chip--in"><img class="su-dot" src="/img/story/ui/dot-ultra.svg" alt="">Sponsored · Skypark, Bratislava</span>
+              <p class="su-ad__t">3 rooms · 93.81 m² · Tower B</p>
+              <p class="su-ad__s">See the kids’ room in 3D</p>
+              <span class="su-btn su-press">Open the room →</span>
+            </div>
+            <img class="su-tap" src="/img/story/ui/tap.svg" alt="" style="left:12.8125rem;top:22.9375rem">
+          </div>
+          <div class="sui">
+            <div class="su-ad" style="left:1.5rem;top:18.125rem">
+              <span class="su-chip su-chip--in"><img class="su-dot" src="/img/story/ui/dot-ultra.svg" alt="">Sponsored · Skypark, Bratislava</span>
+              <p class="su-ad__t">3 rooms · 93.81 m² · Tower B</p>
+              <p class="su-ad__s">See the kids’ room in 3D</p>
+              <span class="su-btn su-press">Open the room →</span>
+            </div>
+            <img class="su-tap" src="/img/story/ui/tap.svg" alt="" style="left:10.875rem;top:25rem">
+          </div>
+        </div>
+        <div class="kf" data-f="1">
+          <div class="kf__cam"><picture><source media="(max-width: 1023.98px)" srcset="/img/story/bg/m1k2.webp"><img src="/img/story/bg/s1k2.webp" alt="" width="1362" height="928"></picture></div>
+          <div class="sui-m">
+            <span class="su-chip su-flash" style="left:1rem;top:1rem"><img class="su-dot" src="/img/story/ui/dot-ultra.svg" alt="">Opened from your ad</span>
+            <span class="su-cart su-in-t" style="left:13.4375rem;top:1rem"><img src="/img/story/ui/i-cart.svg" alt=""><b>€172,000</b></span>
+            <span class="su-rail su-in-r" style="left:17.5rem;top:9.875rem"><i><img src="/img/story/ui/i-layout.svg" alt=""></i><i class="su-hl"><img src="/img/story/ui/i-palette.svg" alt=""></i><i><img src="/img/story/ui/i-settings.svg" alt=""></i></span>
+            <span class="su-bc su-in-l" style="left:1rem;top:23.8125rem"><span>Skypark</span><em>›</em><span>F1B.309</span><em>›</em><b>Kids’ room</b></span>
+          </div>
+          <div class="sui">
+            <span class="su-chip su-flash" style="left:1rem;top:1rem"><img class="su-dot" src="/img/story/ui/dot-ultra.svg" alt="">Opened from your ad</span>
+            <span class="su-cart su-in-t" style="left:34.75rem;top:1rem"><img src="/img/story/ui/i-cart.svg" alt=""><b>€172,000</b></span>
+            <span class="su-rail su-in-r" style="left:38.8125rem;top:10.75rem"><i><img src="/img/story/ui/i-layout.svg" alt=""></i><i class="su-hl"><img src="/img/story/ui/i-palette.svg" alt=""></i><i><img src="/img/story/ui/i-settings.svg" alt=""></i></span>
+            <span class="su-bc su-in-l" style="left:1rem;top:26.25rem"><span>Skypark</span><em>›</em><span>F1B.309</span><em>›</em><b>Kids’ room</b></span>
+          </div>
+        </div>
+        <div class="kf" data-f="2">
+          <div class="kf__cam"><picture><source media="(max-width: 1023.98px)" srcset="/img/story/bg/m2k1.webp"><img src="/img/story/bg/s2k1.webp" alt="" width="1362" height="928" loading="lazy"></picture>
+            <span class="su-s su-chip su-pop" style="left:9.375rem;top:15.625rem;--d:.3s"><img class="su-dot su-ping" src="/img/story/ui/dot-ultra.svg" alt="">Tram · 2 min</span>
+            <span class="su-s su-chip su-pop" style="left:22.5rem;top:11.875rem;--d:.6s"><img class="su-dot su-ping" src="/img/story/ui/dot-violet.svg" alt="">School · 6 min</span>
+            <span class="su-s su-chip su-pop" style="left:29.375rem;top:18.75rem;--d:.9s"><img class="su-dot su-ping" src="/img/story/ui/dot-teal.svg" alt="">Park · 1 min</span></div>
+          <div class="sui-m">
+            <span class="su-bc su-in-l" style="left:1rem;top:1rem"><span>Skypark</span><em>›</em><b>Street view</b></span>
+            <span class="su-chip su-pop" style="left:0.5rem;top:14.25rem;--d:.3s"><img class="su-dot su-ping" src="/img/story/ui/dot-ultra.svg" alt="">Tram · 2 min</span>
+            <span class="su-chip su-pop" style="left:11.4375rem;top:10.8125rem;--d:.6s"><img class="su-dot su-ping" src="/img/story/ui/dot-violet.svg" alt="">School · 6 min</span>
+            <span class="su-chip su-pop" style="left:15rem;top:17.125rem;--d:.9s"><img class="su-dot su-ping" src="/img/story/ui/dot-teal.svg" alt="">Park · 1 min</span>
+            <span class="su-ib su-in-b" style="left:1rem;top:22.0625rem;width:2.5rem;height:3.5rem;border-radius:0.625rem"><img src="/img/story/ui/i-arrow-left.svg" alt=""></span>
+            <span class="su-tile su-in-b su-press" style="left:4rem;top:22.0625rem;--d:1.1s;--p:2.2s"><span><small>Street view</small><b>See it from above</b></span><img src="/img/story/bg/s1k1.webp" alt=""></span>
+            <img class="su-tap" src="/img/story/ui/tap.svg" alt="" style="left:13.1875rem;top:22.6875rem;--d:2.2s">
+          </div>
+          <div class="sui">
+            <span class="su-bc su-in-l" style="left:1rem;top:1rem"><span>Skypark</span><em>›</em><b>Street view</b></span>
+            <span class="su-ib su-in-b" style="left:1rem;top:24.5rem;width:2.5rem;height:3.5rem;border-radius:0.625rem"><img src="/img/story/ui/i-arrow-left.svg" alt=""></span>
+            <span class="su-tile su-in-b su-press" style="left:4rem;top:24.5rem;--d:1.1s;--p:2.2s"><span><small>Street view</small><b>See it from above</b></span><img src="/img/story/bg/s1k1.webp" alt=""></span>
+            <span class="su-rot su-in-b" style="left:36.4375rem;top:25.25rem"><i><img src="/img/story/ui/i-nav-left.svg" alt=""></i><i><img src="/img/story/ui/i-nav-right.svg" alt=""></i></span>
+            <img class="su-tap" src="/img/story/ui/tap.svg" alt="" style="left:13.1875rem;top:25.125rem;--d:2.2s">
+          </div>
+        </div>
+        <div class="kf" data-f="3">
+          <div class="kf__cam"><picture><source media="(max-width: 1023.98px)" srcset="/img/story/bg/m2k2.webp"><img src="/img/story/bg/s2k2.webp" alt="" width="1362" height="928" loading="lazy"></picture>
+            <img class="su-s su-apt su-apt--in" src="/img/story/ui/apt-s2.svg" alt="" style="left:23.25rem;top:16.0625rem;width:3.7188rem;height:2.6875rem"></div>
+          <div class="sui-m">
+            <i class="su-hlbar su-apt su-apt--in" style="left:8.9375rem;top:14.4375rem"></i>
+            <span class="su-bc su-in-l" style="left:1rem;top:1rem"><span>Skypark</span><em>›</em><span>Tower B</span><em>›</em><b>Floor 4</b></span>
+            <div class="su-card su-card--m su-pop-l" style="right:1rem;bottom:1rem;width:13.75rem;--d:.8s">
+              <div class="su-card__head"><b>F1B.309</b><span class="su-chip su-chip--in"><img class="su-dot" src="/img/story/ui/dot-teal.svg" alt="">Available</span></div>
+              <p class="su-row"><span>Rooms</span><b>3</b></p>
+              <p class="su-row"><span>Floor area</span><b>93.81 m²</b></p>
+              <p class="su-row"><span>Floor</span><b>4th</b></p>
+              <p class="su-row"><span>Price</span><b>€172,000</b></p>
+              <div class="su-card__btns"><span class="su-btn su-btn--ghost">Detail</span><span class="su-btn su-press" style="--d:2.4s">Enter 3D<img src="/img/story/ui/i-3d.svg" alt=""></span></div>
+            </div>
+            <img class="su-tap" src="/img/story/ui/tap.svg" alt="" style="left:15.4375rem;top:22.6875rem;--d:2.4s">
+          </div>
+          <div class="sui">
+            <span class="su-bc su-in-l" style="left:1rem;top:1rem"><span>Skypark</span><em>›</em><span>Tower B</span><em>›</em><b>Floor 4</b></span>
+            <i class="su-leader" style="left:24.875rem;top:17.375rem"></i>
+            <div class="su-card su-pop-l" style="left:26.875rem;top:12.25rem;width:13.75rem;--d:.8s">
+              <div class="su-card__head"><b>F1B.309</b><span class="su-chip su-chip--in"><img class="su-dot" src="/img/story/ui/dot-teal.svg" alt="">Available</span></div>
+              <p class="su-row"><span>Rooms</span><b>3</b></p>
+              <p class="su-row"><span>Floor area</span><b>93.81 m²</b></p>
+              <p class="su-row"><span>Floor</span><b>4th</b></p>
+              <p class="su-row"><span>Price</span><b>€172,000</b></p>
+              <div class="su-card__btns"><span class="su-btn su-btn--ghost">Detail</span><span class="su-btn su-press" style="--d:2.4s">Enter 3D<img src="/img/story/ui/i-3d.svg" alt=""></span></div>
+            </div>
+            <span class="su-rot su-in-b" style="left:36.4375rem;top:25.25rem"><i><img src="/img/story/ui/i-nav-left.svg" alt=""></i><i><img src="/img/story/ui/i-nav-right.svg" alt=""></i></span>
+            <img class="su-tap" src="/img/story/ui/tap.svg" alt="" style="left:35.75rem;top:20.9375rem;--d:2.4s">
+          </div>
+        </div>
+        <div class="kf" data-f="4">
+          <div class="kf__cam"><picture><source media="(max-width: 1023.98px)" srcset="/img/story/bg/m2k3.webp"><img class="su-view" src="/img/story/bg/s2k3.webp" alt="" width="1362" height="928" loading="lazy"></picture></div>
+          <div class="sui-m">
+            <span class="su-toggle su-in-b" style="left:4.4375rem;top:23.25rem"><i class="su-toggle__pill"></i><span>Today</span><span>After completion</span></span>
+            <span class="su-bc su-in-l" style="left:1rem;top:20.8125rem"><span>F1B.309</span><em>›</em><b>Living room</b></span>
+            <span class="su-cart su-in-t" style="left:13.4375rem;top:1rem"><img src="/img/story/ui/i-cart.svg" alt=""><b>€172,000</b></span>
+            <span class="su-rail su-in-r" style="left:17.5rem;top:9.875rem"><i><img src="/img/story/ui/i-layout.svg" alt=""></i><i><img src="/img/story/ui/i-palette.svg" alt=""></i><i><img src="/img/story/ui/i-settings.svg" alt=""></i></span>
+          </div>
+          <div class="sui">
+            <span class="su-toggle su-in-b" style="left:15.0938rem;top:25.6875rem"><i class="su-toggle__pill"></i><span>Today</span><span>After completion</span></span>
+            <span class="su-bc su-in-l" style="left:1rem;top:23.25rem"><span>F1B.309</span><em>›</em><b>Living room</b></span>
+            <span class="su-cart su-in-t" style="left:34.75rem;top:1rem"><img src="/img/story/ui/i-cart.svg" alt=""><b>€172,000</b></span>
+            <span class="su-rail su-in-r" style="left:38.8125rem;top:10.75rem"><i><img src="/img/story/ui/i-layout.svg" alt=""></i><i><img src="/img/story/ui/i-palette.svg" alt=""></i><i><img src="/img/story/ui/i-settings.svg" alt=""></i></span>
+          </div>
+        </div>
+        <div class="kf" data-f="5">
+          <div class="kf__cam"><picture><source media="(max-width: 1023.98px)" srcset="/img/story/bg/m3k1.webp"><img src="/img/story/bg/s3.webp" alt="" width="1362" height="928" loading="lazy"></picture></div>
+          <div class="sui-m">
+            <div class="aichat su-chat su-chat--m su-in-l" style="left:1rem;top:6.3125rem">
+              <div class="aichat__head"><span class="orb orb--28"><canvas data-compound="orb" data-speed="6"></canvas></span><span class="aichat__title"><span class="jk">NYRYN Assistant</span><span class="o50">Buyer · 11:18 p.m.</span></span></div>
+              <div class="aichat__msgs">
+                <p class="aichat__q">Make it lighter, add a corner sofa.</p>
+                <div class="aichat__a">
+                  <span class="orb orb--24"><canvas data-compound="orb" data-speed="6"></canvas></span>
+                  <div class="aichat__content">
+                    <p class="aichat__p">Done. Here’s what changes in the living room:</p>
+                    <ul class="aichat__list"><li><span>Flooring&nbsp; ·&nbsp; Light oak</span><span>Included</span></li><li><span>Corner sofa&nbsp; ·&nbsp; Bouclé, light grey</span><span>+€1,750</span></li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="aichat__foot"><div class="aichat__input"><span class="o40">Ask anything…</span><span class="send"><img src="/img/ai/i-send.svg" alt="" width="14" height="14"></span></div></div>
+            </div>
+            <span class="su-cart su-in-t" style="right:1rem;top:1rem;padding:0.5rem 0.75rem"><img src="/img/story/ui/i-cart.svg" alt=""><b>€172,000</b></span>
+          </div>
+          <div class="sui">
+            <div class="aichat su-chat su-in-l" style="left:1rem;top:1rem">
+              <div class="aichat__head"><span class="orb orb--28"><canvas data-compound="orb" data-speed="6"></canvas></span><span class="aichat__title"><span class="jk">NYRYN Assistant</span><span class="o50">Buyer · 11:18 p.m.</span></span></div>
+              <div class="aichat__msgs">
+                <p class="aichat__q">Make it lighter, add a corner sofa.</p>
+                <div class="aichat__a">
+                  <span class="orb orb--24"><canvas data-compound="orb" data-speed="6"></canvas></span>
+                  <div class="aichat__content">
+                    <p class="aichat__p">Done. Here’s what changes in the living room:</p>
+                    <ul class="aichat__list"><li><span>Flooring&nbsp; ·&nbsp; Light oak</span><span>Included</span></li><li><span>Corner sofa&nbsp; ·&nbsp; Bouclé, light grey</span><span>+€1,750</span></li></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="aichat__foot"><div class="aichat__input"><span class="o40">Ask anything…</span><span class="send"><img src="/img/ai/i-send.svg" alt="" width="14" height="14"></span></div></div>
+            </div>
+            <span class="su-cart su-in-t" style="left:34.75rem;top:1rem"><img src="/img/story/ui/i-cart.svg" alt=""><b>€172,000</b></span>
+            <span class="su-bc su-in-l" style="left:1rem;top:26.25rem"><span>F1B.309</span><em>›</em><b>Living room</b></span>
+          </div>
+        </div>
+        <div class="kf" data-f="6">
+          <div class="kf__cam"><picture><source media="(max-width: 1023.98px)" srcset="/img/story/bg/m3k2.webp"><img class="su-lighter" src="/img/story/bg/s3.webp" alt="" width="1362" height="928" loading="lazy"></picture>
+            <span class="su-s su-hot su-hot--on" style="left:33.6875rem;top:18rem"><img src="/img/story/ui/i-hot-active.svg" alt=""></span>
+            <span class="su-s su-hot" style="left:22.125rem;top:16.5625rem;--d:.4s"><img src="/img/story/ui/i-hot.svg" alt=""></span>
+            <span class="su-s su-hot" style="left:3.875rem;top:15.875rem;--d:.8s"><img src="/img/story/ui/i-hot.svg" alt=""></span></div>
+          <div class="sui-m">
+            <span class="su-hot su-hot--on" style="left:14.8125rem;top:18.625rem"><img src="/img/story/ui/i-hot-active.svg" alt=""></span>
+            <span class="su-hot" style="left:11.625rem;top:15.125rem;--d:.4s"><img src="/img/story/ui/i-hot.svg" alt=""></span>
+            <span class="su-hot" style="left:1.3125rem;top:16.75rem;--d:.8s"><img src="/img/story/ui/i-hot.svg" alt=""></span>
+            <span class="su-bc su-in-l" style="left:1rem;top:20.0625rem"><span>Finishes</span><em>›</em><b>Living room</b></span>
+            <div class="su-fin su-fin--m" style="left:-8rem;top:22.3125rem">
+              <span class="su-ib" style="width:2.5rem;height:3.25rem;border-radius:0.625rem"><img src="/img/story/ui/i-arrow-left.svg" alt=""></span>
+              <span class="su-sw" style="--k:0"><img src="/img/story/ui/sw-floor.webp" alt=""><span><small>Flooring</small><b>Light oak</b></span></span>
+              <span class="su-sw" style="--k:1"><img src="/img/story/ui/sw-walls.webp" alt=""><span><small>Walls</small><b>Warm white</b></span></span>
+              <span class="su-sw" style="--k:2"><img src="/img/story/ui/sw-sofa.webp" alt=""><span><small>Sofa</small><b>Bouclé</b></span></span>
+              <span class="su-sw" style="--k:3"><img src="/img/story/ui/sw-worktop.webp" alt=""><span><small>Worktop</small><b>Light stone</b></span></span>
+              <span class="su-price"><img src="/img/story/ui/i-price.svg" alt=""><b>+€1,750</b></span>
+              <i class="su-sel"></i>
+            </div>
+            <span class="su-cart su-in-t" style="right:1rem;top:1rem;padding:0.5rem 0.75rem"><img src="/img/story/ui/i-cart.svg" alt=""><b class="su-count" data-from="172000" data-to="173750" data-at="2600">€172,000</b></span>
+          </div>
+          <div class="sui">
+            <span class="su-bc su-in-l" style="left:1rem;top:22.5rem"><span>Finishes</span><em>›</em><b>Living room</b></span>
+            <div class="su-fin" style="left:1rem;top:24.75rem">
+              <span class="su-ib" style="width:2.5rem;height:3.25rem;border-radius:0.625rem"><img src="/img/story/ui/i-arrow-left.svg" alt=""></span>
+              <span class="su-sw" style="--k:0"><img src="/img/story/ui/sw-floor.webp" alt=""><span><small>Flooring</small><b>Light oak</b></span></span>
+              <span class="su-sw" style="--k:1"><img src="/img/story/ui/sw-walls.webp" alt=""><span><small>Walls</small><b>Warm white</b></span></span>
+              <span class="su-sw" style="--k:2"><img src="/img/story/ui/sw-sofa.webp" alt=""><span><small>Sofa</small><b>Bouclé</b></span></span>
+              <span class="su-sw" style="--k:3"><img src="/img/story/ui/sw-worktop.webp" alt=""><span><small>Worktop</small><b>Light stone</b></span></span>
+              <span class="su-price"><img src="/img/story/ui/i-price.svg" alt=""><b>+€1,750</b></span>
+              <i class="su-sel"></i>
+            </div>
+            <span class="su-cart su-in-t" style="left:34.8125rem;top:1rem"><img src="/img/story/ui/i-cart.svg" alt=""><b class="su-count" data-from="172000" data-to="173750" data-at="2600">€172,000</b></span>
+          </div>
+        </div>
+        <div class="kf" data-f="7">
+          <div class="kf__cam"><picture><source media="(max-width: 1023.98px)" srcset="/img/story/bg/m4.webp"><img src="/img/story/bg/s4.webp" alt="" width="1362" height="928" loading="lazy"></picture>
+            <span class="su-s su-who su-who--vi" style="left:15.625rem;top:15.625rem">Jana</span>
+            <span class="su-s su-who su-who--te" style="left:29.375rem;top:13.125rem">Tomáš</span></div>
+          <div class="sui-m">
+            <span class="su-who su-who--vi" style="left:5.3125rem;top:14.25rem">Jana</span>
+            <span class="su-who su-who--te" style="left:12.25rem;top:9.375rem">Tomáš</span>
+            <span class="su-tour su-in-t" style="left:7.6875rem;top:1rem"><span class="su-avs"><i style="--k:0">AK</i><i style="--k:1">JK</i><i style="--k:2">TK</i></span><b>3 touring together</b></span>
+            <span class="su-rail su-in-r" style="left:17.5rem;top:9.875rem"><i><img src="/img/story/ui/i-layout.svg" alt=""></i><i><img src="/img/story/ui/i-palette.svg" alt=""></i><i class="su-hl"><img src="/img/story/ui/i-user.svg" alt=""></i></span>
+            <span class="su-bc su-in-l" style="left:1rem;top:23.8125rem"><span>F1B.309</span><em>›</em><b>Kitchen</b></span>
+          </div>
+          <div class="sui">
+            <span class="su-tour su-in-t" style="left:29rem;top:1rem"><span class="su-avs"><i style="--k:0">AK</i><i style="--k:1">JK</i><i style="--k:2">TK</i></span><b>3 touring together</b></span>
+            <span class="su-rail su-in-r" style="left:38.8125rem;top:10.75rem"><i><img src="/img/story/ui/i-layout.svg" alt=""></i><i><img src="/img/story/ui/i-palette.svg" alt=""></i><i class="su-hl"><img src="/img/story/ui/i-user.svg" alt=""></i></span>
+            <span class="su-bc su-in-l" style="left:1rem;top:26.25rem"><span>F1B.309</span><em>›</em><b>Kitchen</b></span>
+          </div>
+        </div>
+        <div class="kf" data-f="8">
+          <div class="kf__cam"><picture><source media="(max-width: 1023.98px)" srcset="/img/story/bg/m4.webp"><img src="/img/story/bg/s4.webp" alt="" width="1362" height="928" loading="lazy"></picture></div>
+          <div class="sui-m">
+            <div class="su-book su-in-r" style="left:5.5rem;top:6.5625rem">
+              <b class="su-book__t">Book a call</b>
+              <p class="su-book__s">with Skypark sales · 20 min</p>
+              <div class="su-book__g"><small>Day</small><span class="su-opts" style="width:11.1875rem"><i class="su-pick" style="--d:1s">Thu 20</i><i>Fri 21</i><i>Mon 24</i></span></div>
+              <div class="su-book__g"><small>Time</small><span class="su-opts" style="width:9.8125rem"><i class="su-pick" style="--d:1.6s">8:30</i><i>10:00</i><i>14:30</i></span></div>
+              <span class="su-btn su-btn--book su-press" style="--d:2.3s;--n:1"><span class="su-btn__a">Book a call<img src="/img/story/ui/i-calendar.svg" alt=""></span><span class="su-btn__b">Call booked<img src="/img/icons/check-white.svg" alt=""></span></span>
+            </div>
+            <span class="su-chip su-chip--l su-in-t" style="left:1rem;top:1rem">3 touring together</span>
+            <span class="su-bc su-in-l" style="left:1rem;top:23.8125rem"><span>F1B.309</span><em>›</em><b>Kitchen</b></span>
+            <img class="su-tap" src="/img/story/ui/tap.svg" alt="" style="left:11.75rem;top:18.0625rem;--d:2.3s;--n:1">
+          </div>
+          <div class="sui">
+            <div class="su-book su-in-r" style="left:26.8125rem;top:7.1563rem">
+              <b class="su-book__t">Book a call</b>
+              <p class="su-book__s">with Skypark sales · 20 min</p>
+              <div class="su-book__g"><small>Day</small><span class="su-opts" style="width:11.1875rem"><i class="su-pick" style="--d:1s">Thu 20</i><i>Fri 21</i><i>Mon 24</i></span></div>
+              <div class="su-book__g"><small>Time</small><span class="su-opts" style="width:9.8125rem"><i class="su-pick" style="--d:1.6s">8:30</i><i>10:00</i><i>14:30</i></span></div>
+              <span class="su-btn su-btn--book su-press" style="--d:2.3s;--n:1"><span class="su-btn__a">Book a call<img src="/img/story/ui/i-calendar.svg" alt=""></span><span class="su-btn__b">Call booked<img src="/img/icons/check-white.svg" alt=""></span></span>
+            </div>
+            <span class="su-chip su-chip--l su-in-t" style="left:1rem;top:1rem">3 touring together</span>
+            <span class="su-bc su-in-l" style="left:1rem;top:26.25rem"><span>F1B.309</span><em>›</em><b>Kitchen</b></span>
+            <img class="su-tap" src="/img/story/ui/tap.svg" alt="" style="left:33.0625rem;top:18.6875rem;--d:2.3s;--n:1">
+          </div>
+        </div>
+        <div class="kf" data-f="9">
+          <div class="kf__cam"><picture><source media="(max-width: 1023.98px)" srcset="/img/story/bg/m4.webp"><img src="/img/story/bg/s4.webp" alt="" width="1362" height="928" loading="lazy"></picture></div>
+          <i class="su-s su-dim"></i>
+          <div class="sui-m">
+            <i class="su-dim"></i>
+            <span class="su-chip su-chip--l su-chip--m su-pop" style="left:1rem;top:1rem;--d:1s"><img class="su-dot" src="/img/story/ui/dot-teal.svg" alt="">8:30 a.m. · Sales team</span>
+            <div class="su-lead su-lead--m">
+              <span class="su-chip su-chip--in su-chip--l su-chip--m"><img class="su-dot su-ping" src="/img/story/ui/dot-teal.svg" alt="">Warm lead, ready to reserve</span>
+              <b class="su-lead__n">Anna Kowalski · London</b>
+              <p class="su-row su-row--50" style="--k:0"><span>Saved</span><b>F1B.309, F1B.212</b></p>
+              <p class="su-row su-row--50" style="--k:1"><span>Finishes</span><b>Natural oak, corner sofa</b></p>
+              <p class="su-row su-row--50" style="--k:2"><span>Questions</span><b>4 (parking, school, view)</b></p>
+              <p class="su-row su-row--50" style="--k:3"><span>Call</span><b>Today 8:30 a.m.</b></p>
+              <span class="su-btn">Call Anna</span>
+            </div>
+          </div>
+          <div class="sui">
+            <span class="su-chip su-chip--l su-pop" style="left:1.5rem;top:1.5rem;--d:1s"><img class="su-dot" src="/img/story/ui/dot-teal.svg" alt="">8:30 a.m. · Sales team</span>
+            <div class="su-lead">
+              <span class="su-chip su-chip--in su-chip--l"><img class="su-dot su-ping" src="/img/story/ui/dot-teal.svg" alt="">Warm lead, ready to reserve</span>
+              <b class="su-lead__n">Anna Kowalski · London</b>
+              <p class="su-row su-row--50" style="--k:0"><span>Saved</span><b>F1B.309, F1B.212</b></p>
+              <p class="su-row su-row--50" style="--k:1"><span>Finishes</span><b>Natural oak, corner sofa</b></p>
+              <p class="su-row su-row--50" style="--k:2"><span>Questions</span><b>4 (parking, school, view)</b></p>
+              <p class="su-row su-row--50" style="--k:3"><span>Call</span><b>Today 8:30 a.m.</b></p>
+              <span class="su-btn">Call Anna</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+   </div>
+  </div>
+</section>
+
+<!-- hero → story flying screen (desktop + mobile) -->
+<div class="fly" id="fly" aria-hidden="true"><div class="fly__bezel"><img class="fly__img" alt=""></div><div class="fly__screen"></div></div>
+
+<!-- ================= Statement (Figma 110:87354 + states 110:88291, mobile 160:1373) ================= -->
+<section class="statement" id="statement" aria-label="Showroom closes at 6. Nyryn never does.">
+  <div class="statement__pin">
+    <div class="statement__bg" aria-hidden="true"></div>
+    <div class="statement__frame">
+      <div class="statement__clock" aria-hidden="true">
+        <div class="statement__clockui">
+          <svg class="statement__svg" viewBox="0 0 600 600" width="600" height="600">
+            <defs>
+              <linearGradient id="arcgrad" x1="300" y1="0" x2="300" y2="600" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#C9CCFF"/><stop offset=".5" stop-color="#7B6BFF"/><stop offset="1" stop-color="#4B3BE0"/>
+              </linearGradient>
+            </defs>
+            <circle class="statement__track" cx="300" cy="300" r="300"/>
+            <!-- 9 a.m. (left) → 12 (top) → 3 (right) → 6 p.m. (bottom), 270° -->
+            <path class="statement__arc" pathLength="1" d="M0 300A300 300 0 1 1 300 600"/>
+          </svg>
+          <img class="statement__ticks" src="/img/statement/ticks.svg" alt="" width="580" height="580">
+          <span class="statement__dot statement__dot--start"></span>
+          <span class="statement__dot statement__dot--head"></span>
+          <span class="statement__lbl statement__lbl--12">12 p.m.</span>
+          <span class="statement__lbl statement__lbl--9">9 a.m.</span>
+          <span class="statement__lbl statement__lbl--6">6 p.m.</span>
+          <span class="statement__lbl statement__lbl--now">9 a.m.</span>
+        </div>
+        <div class="statement__orb"><canvas data-compound="statement" data-speed="4"></canvas></div>
+      </div>
+      <p class="h-xl statement__text statement__text--a">Showroom<br class="br-keep">closes at 6.</p>
+      <p class="h-xl statement__text statement__text--b">Nyryn<br class="br-keep">never does.</p>
+      <div class="statement__chips" aria-hidden="true">
+        <span class="chip statement__chip statement__chip--a"><img src="/img/statement/active-point.svg" alt="" width="16" height="16"><span class="label-m">Showroom</span><span class="body-s o55">9 h a day</span></span>
+        <span class="chip statement__chip statement__chip--b"><img src="/img/statement/active-point-dark.svg" alt="" width="16" height="16"><span class="label-m">Nyryn</span><span class="body-s statement__pale">24 h a day</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Features (Figma 110:87382, mobile 160:1397) ================= -->
+<section class="sec features" id="features" aria-labelledby="features-title">
+  <div class="sechead" data-reveal>
+    <span class="chip">Digital marketplace</span>
+    <h2 class="h-l" id="features-title">Forget emails <br>and spreadsheets</h2>
+    <p class="body-m o70 sechead__lead">Your buyers already buy everything online. Now they can buy their home the same way, and your team can sell it from one place.</p>
+  </div>
+  <div class="cards3 slider" id="features-slider" data-reveal-stagger>
+    <article class="fcard slider__item">
+      <div class="fcard__visual fv fv--platform" aria-hidden="true">
+        <div class="fv-mods">
+          <div class="fv-mods__row"><span class="tile tile--on"><img src="/img/icons/arrow-right-white.svg" alt="" width="16" height="16"><span>Reserve</span></span><span class="tile"><img src="/img/icons/shop.svg" alt="" width="16" height="16"><span>Market</span></span></div>
+          <div class="fv-mods__row"><span class="tile"><img src="/img/icons/palette.svg" alt="" width="16" height="16"><span>Standards</span></span><span class="tile"><img src="/img/icons/layout-left.svg" alt="" width="16" height="16"><span>Plans</span></span></div>
+          <div class="fv-mods__row"><span class="tile"><img src="/img/icons/info-circle.svg" alt="" width="16" height="16"><span>Info</span></span><span class="tile"><img src="/img/icons/settings.svg" alt="" width="16" height="16"><span>Settings</span></span></div>
+        </div>
+        <div class="aptcard">
+          <div class="aptcard__plan"><img src="/img/features/floor-plan.webp" alt="" width="392" height="164" loading="lazy"></div>
+          <div class="aptcard__stats"><span><b class="jk">€178,000</b><i>Price</i></span><span><b class="jk">93.81 m²</b><i>Area</i></span></div>
+          <div class="aptcard__rows"><p><span>Unit</span><b>F1B.309</b></p><p><span>Floor</span><b>4th</b></p><p><span>Rooms</span><b>3</b></p></div>
+        </div>
+      </div>
+      <div class="fcard__text">
+        <h3 class="h-s">One platform, <br>end to end</h3>
+        <p class="body-m o70">A digital twin, configurator and marketplace, all in a single cloud.</p>
+      </div>
+    </article>
+    <article class="fcard slider__item">
+      <div class="fcard__visual fv fv--data" aria-hidden="true">
+        <div class="aptlist">
+          <p class="aptlist__head"><img src="/img/icons/arrow-left.svg" alt="" width="16" height="16"><span class="jk">Apartment list</span></p>
+          <div class="aptlist__switch"><span class="aptlist__list"><img src="/img/icons/list-white.svg" alt="" width="14" height="14">List</span><span class="aptlist__ib"><img src="/img/icons/filter-list.svg" alt="" width="14" height="14"></span><span class="aptlist__ib"><img src="/img/icons/multiple-pages.svg" alt="" width="14" height="14"></span></div>
+          <div class="aptlist__filters"><span class="is-on">10th floor<img src="/img/icons/xmark-accent.svg" alt="" width="12" height="12"></span><span>Status</span><span>Rooms</span><span>Price</span></div>
+          <div class="aptlist__rows">
+            <p><b>B22H</b><span>56 m²</span><i class="sdot sdot--te"></i></p>
+            <p><b>B23A</b><span>74 m²</span><i class="sdot sdot--vi"></i></p>
+          </div>
+        </div>
+      </div>
+      <div class="fcard__text">
+        <h3 class="h-s">Invaluable data <br>for all teams</h3>
+        <p class="body-m o70">One source of truth for sales, marketing and leadership, across all your projects.</p>
+      </div>
+    </article>
+    <article class="fcard slider__item">
+      <div class="fcard__visual fv fv--showroom" aria-hidden="true">
+        <div class="datepick">
+          <div class="datepick__q"><span class="jk">Interested in a viewing?</span><span>Pick a date that suits you.</span></div>
+          <div class="datepick__month"><span class="datepick__arr"><img src="/img/icons/nav-arrow-left.svg" alt="" width="14" height="14"></span><b>Thursday 20 May</b><span class="datepick__arr"><img src="/img/icons/nav-arrow-right.svg" alt="" width="14" height="14"></span></div>
+          <div class="datepick__grid">
+            <span class="d">Mo</span><span class="d">Tu</span><span class="d">We</span><span class="d">Th</span><span class="d">Fr</span><span class="d">Sa</span><span class="d">Su</span>
+            <span class="x">17</span><span class="a">18</span><span class="a">19</span><span class="s">20</span><span class="a">21</span><span class="x">22</span><span class="x">23</span>
+            <span class="x">24</span><span class="a">25</span><span class="a">26</span><span class="a">27</span><span class="x">28</span><span class="x">29</span><span class="x">30</span>
+          </div>
+        </div>
+        <img class="datepick__agent" src="/img/features/agent.webp" alt="" width="72" height="72" loading="lazy">
+        <span class="notif"><span class="notif__ok"><img src="/img/icons/check-white.svg" alt="" width="14" height="14"></span>Request sent</span>
+      </div>
+      <div class="fcard__text">
+        <h3 class="h-s">Close deals <br>from anywhere</h3>
+        <p class="body-m o70">Online, in the showroom or at a meeting. Same apartment, cart and history.</p>
+      </div>
+    </article>
+  </div>
+  <div class="dots" data-dots-for="features-slider" aria-hidden="true"><span class="is-active"></span><span></span><span></span></div>
+</section>
+
+<!-- ================= Teams (Figma 110:87579, mobile 160:1416) ================= -->
+<section class="sec sec--mist teams" id="teams" aria-labelledby="teams-title">
+  <div class="sechead" data-reveal>
+    <span class="chip">Less busywork</span>
+    <h2 class="h-l" id="teams-title">One platform <br>for all your teams</h2>
+    <p class="body-m o70 sechead__lead">From sales to the CEO, Nyryn simplifies selling<br class="br-d"> and turns buyer data into insight each team can use.</p>
+  </div>
+  <div class="teams__panel" data-reveal>
+    <div class="tabs" role="tablist" aria-label="Teams">
+      <button class="tab is-active" role="tab" aria-selected="true" aria-controls="team-0" id="tab-0">Sales</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="team-1" id="tab-1" tabindex="-1">Marketing</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="team-2" id="tab-2" tabindex="-1">Leadership</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="team-3" id="tab-3" tabindex="-1">Options &amp; upgrades</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="team-4" id="tab-4" tabindex="-1">Product development</button>
+    </div>
+    <div class="teams__cards slider" id="teams-slider">
+
+      <!-- Sales · ultramarine -->
+      <article class="tcard slider__item is-active" role="tabpanel" id="team-0" aria-labelledby="tab-0">
+        <div class="tcard__text">
+          <h3 class="tcard__title"><img src="/img/teams/i-key.svg" alt="" width="38" height="38"><span class="h-m">Sales</span></h3>
+          <p class="body-m o70">Get warm leads overnight, cutting the time<br class="br-d"> per client from 3 hours to 1.5.</p>
+        </div>
+        <div class="tvis" aria-hidden="true">
+          <canvas class="tvis__bg" data-compound="team" data-family="ultramarine" data-params='{"phase":0.2,"flow":0.59,"form":0.34,"angle":-20,"calmStrength":0,"calmSize":45,"calm":{"x":30,"y":25},"detail":0.12}'></canvas>
+          <div class="tp tp--sales">
+            <div class="tp__head"><span class="tp__t"><b>Reservation request</b><i>Skypark · Tower B</i></span><span class="pill pill--te">New</span></div>
+            <div class="tp__buyer"><span class="avatar">AK</span><span class="tp__t"><b>Anna Kowalski</b><i>London · 11:04 p.m. · 3rd visit</i></span></div>
+            <div class="tp__apt"><img src="/img/features/floor-plan.webp" alt="" width="64" height="48"><span class="tp__t"><b>F1B.309 · 3 rooms</b><i>93.81 m² · 4th floor</i></span></div>
+            <div class="tp__rows">
+              <p><span>Apartment</span><b>€172,000</b></p>
+              <p><span>Standards</span><b>+€2,200</b></p>
+              <p><span>Cellar</span><b>+€5,000</b></p>
+              <p><span>Parking space</span><b>+€25,000</b></p>
+            </div>
+            <p class="tp__total"><span>Total</span><b class="jk">€204,200</b></p>
+            <div class="tp__btns"><span class="mbtn mbtn--primary">Call Anna</span><span class="mbtn">Open cart</span></div>
+          </div>
+          <span class="tchip tchip--top" style="--x:375px"><span class="tchip__ic"><img src="/img/teams/i-check-teal.svg" alt="" width="14" height="14"></span>Warm lead, ready to reserve</span>
+        </div>
+      </article>
+
+      <!-- Marketing · violet -->
+      <article class="tcard slider__item" role="tabpanel" id="team-1" aria-labelledby="tab-1">
+        <div class="tcard__text">
+          <h3 class="tcard__title"><img src="/img/teams/i-megaphone.svg" alt="" width="38" height="38"><span class="h-m">Marketing</span></h3>
+          <p class="body-m o70">See which ads bring buyers who reserve, not just clicks.</p>
+        </div>
+        <div class="tvis" aria-hidden="true">
+          <canvas class="tvis__bg" data-compound="team" data-family="violet"></canvas>
+          <div class="tp">
+            <div class="tp__head"><span class="tp__t"><b>Spring campaign</b><i>Skypark · last 30 days</i></span><span class="pill pill--te">Live</span></div>
+            <div class="kpis kpis--3"><span><b class="jk">12,480</b><i>Ad clicks</i></span><span><b class="jk">3,120</b><i>Virtual tours</i></span><span><b class="jk">42</b><i>Reservations</i></span></div>
+            <p class="tp__label">Reservations by channel</p>
+            <div class="bars">
+              <p><span>Instagram</span><span class="bar"><i style="width:46%"></i></span><b>46 %</b></p>
+              <p><span>Google</span><span class="bar"><i style="width:31%"></i></span><b>31 %</b></p>
+              <p><span>Facebook</span><span class="bar"><i style="width:23%"></i></span><b>23 %</b></p>
+            </div>
+          </div>
+          <span class="tchip" style="--x:426px"><span class="tchip__ic"><img src="/img/teams/i-sparks-um.svg" alt="" width="14" height="14"></span>€38 per reservation</span>
+        </div>
+      </article>
+
+      <!-- Leadership · teal -->
+      <article class="tcard slider__item" role="tabpanel" id="team-2" aria-labelledby="tab-2">
+        <div class="tcard__text">
+          <h3 class="tcard__title"><img src="/img/teams/i-graph-up-38.svg" alt="" width="38" height="38"><span class="h-m">Leadership</span></h3>
+          <p class="body-m o70">Sales, reservations and demand across every project, live in one overview.</p>
+        </div>
+        <div class="tvis" aria-hidden="true">
+          <canvas class="tvis__bg" data-compound="team" data-family="teal"></canvas>
+          <div class="tp">
+            <div class="tp__head"><span class="tp__t"><b>All projects</b><i>4 projects · 312 units</i></span><span class="pill">This month</span></div>
+            <div class="kpis kpis--2"><span><b class="jk">€18.4M</b><i>Revenue</i></span><span><b class="jk">19 days</b><i>To reservation</i></span></div>
+            <div class="status"><i style="--w:221.2"></i><i style="--w:48.4"></i><i style="--w:84.4"></i></div>
+            <div class="legend"><span><img src="/img/teams/dot-ink.svg" alt="" width="8" height="8">Sold 62 %</span><span><img src="/img/teams/dot-vi.svg" alt="" width="8" height="8">Reserved 14 %</span><span><img src="/img/teams/dot-te.svg" alt="" width="8" height="8">Available 24 %</span></div>
+            <div class="floors">
+              <p><span>5F</span><i></i><i></i><i></i><i></i><i></i><i></i><i class="v"></i><i></i></p>
+              <p><span>4F</span><i></i><i></i><i class="v"></i><i></i><i></i><i></i><i class="t"></i><i></i></p>
+              <p><span>3F</span><i></i><i></i><i></i><i class="t"></i><i class="v"></i><i></i><i></i><i class="t"></i></p>
+              <p><span>2F</span><i></i><i class="v"></i><i></i><i></i><i class="t"></i><i class="t"></i><i></i><i></i></p>
+              <p><span>1F</span><i></i><i></i><i class="t"></i><i class="t"></i><i></i><i class="v"></i><i class="t"></i><i class="t"></i></p>
+            </div>
+          </div>
+          <span class="tchip" style="--x:433px"><span class="tchip__ic"><img src="/img/teams/i-graph-up.svg" alt="" width="14" height="14"></span>+€1.2M this month</span>
+        </div>
+      </article>
+
+      <!-- Options & upgrades · violet -->
+      <article class="tcard slider__item" role="tabpanel" id="team-3" aria-labelledby="tab-3">
+        <div class="tcard__text">
+          <h3 class="tcard__title"><img src="/img/teams/i-sofa.svg" alt="" width="38" height="38"><span class="h-m">Options &amp; upgrades</span></h3>
+          <p class="body-m o70">Buyers choose finishes and furniture online, and every upgrade adds to the sale.</p>
+        </div>
+        <div class="tvis" aria-hidden="true">
+          <canvas class="tvis__bg" data-compound="team" data-family="violet" data-params='{"phase":0.31}'></canvas>
+          <div class="tp">
+            <div class="tp__head"><span class="tp__t"><b>Upgrades · F1B.309</b><i>Chosen by the buyer online</i></span><span class="pill pill--um">In cart</span></div>
+            <div class="swatches"><img src="/img/teams/sw1.webp" alt="" width="44" height="44"><img class="is-on" src="/img/teams/sw2.webp" alt="" width="44" height="44"><img src="/img/teams/sw3.webp" alt="" width="44" height="44"><img src="/img/teams/sw4.webp" alt="" width="44" height="44"><img src="/img/teams/sw5.webp" alt="" width="44" height="44"></div>
+            <div class="tp__rows tp__rows--opt">
+              <p><span><b>Flooring</b><i>Natural oak</i></span><b>+€1,200</b></p>
+              <p><span><b>Kitchen</b><i>Premium line</i></span><b>+€4,800</b></p>
+              <p><span><b>Bathroom</b><i>Large-format tiles</i></span><b>+€2,100</b></p>
+              <p><span><b>Smart home</b><i>Lights and blinds</i></span><b>+€1,500</b></p>
+            </div>
+            <p class="tp__total"><span>Upgrades total</span><b class="jk">+€9,600</b></p>
+          </div>
+          <span class="tchip" style="--x:440px"><span class="tchip__ic"><img src="/img/teams/i-check-teal2.svg" alt="" width="14" height="14"></span>Added to the sale</span>
+        </div>
+      </article>
+
+      <!-- Product development · teal -->
+      <article class="tcard slider__item" role="tabpanel" id="team-4" aria-labelledby="tab-4">
+        <div class="tcard__text">
+          <h3 class="tcard__title"><img src="/img/teams/i-building.svg" alt="" width="38" height="38"><span class="h-m">Product development</span></h3>
+          <p class="body-m o70">Learn which layouts and finishes buyers want before you plan the next project.</p>
+        </div>
+        <div class="tvis" aria-hidden="true">
+          <canvas class="tvis__bg" data-compound="team" data-family="teal" data-params='{"phase":0.29}'></canvas>
+          <div class="tp">
+            <div class="tp__head"><span class="tp__t"><b>Buyer demand</b><i>Tower B · 2,840 buyers</i></span><span class="pill pill--vi"><img src="/img/teams/i-sparks-vi12.svg" alt="" width="12" height="12">Insights</span></div>
+            <p class="tp__label">Most wanted layouts</p>
+            <div class="cols">
+              <p><b>12 %</b><i style="--h:26"></i><span>1 room</span></p>
+              <p class="is-top"><b>41 %</b><i style="--h:90"></i><span>2 rooms</span></p>
+              <p><b>33 %</b><i style="--h:73"></i><span>3 rooms</span></p>
+              <p><b>14 %</b><i style="--h:31"></i><span>4 rooms</span></p>
+            </div>
+            <p class="tp__label">Most asked questions</p>
+            <div class="qpills"><span>Parking</span><span>Kindergarten</span><span>Pets</span><span>Balcony size</span></div>
+          </div>
+          <span class="tchip" style="--x:385px"><span class="tchip__ic"><img src="/img/teams/i-sparks-vi.svg" alt="" width="14" height="14"></span>2-room units sell 2× faster</span>
+        </div>
+      </article>
+    </div>
+    <div class="dots" data-dots-for="teams-slider" aria-hidden="true"><span class="is-active"></span><span></span><span></span><span></span><span></span></div>
+  </div>
+  <a class="btn btn--secondary" href="#" data-reveal>What each team gets</a>
+</section>
+
+<!-- ================= Marketplace (Figma 110:87656, mobile 160:1455) ================= -->
+<section class="sec market" id="marketplace" aria-labelledby="market-title">
+  <div class="sechead" data-reveal>
+    <span class="chip">Earn while the building goes up</span>
+    <h2 class="h-l" id="market-title">A whole life's worth <br>of revenue</h2>
+    <p class="body-m o70 sechead__lead">Every apartment still needs a mortgage, insurance, a kitchen, a sofa. <br>Nyryn’s marketplace brings those sales into your project, in the same cart. More revenue from every unit, without pouring more concrete.</p>
+  </div>
+  <div class="cards3 cards3--wrap slider" id="market-slider" data-reveal-stagger>
+    <article class="mcard slider__item"><img class="mcard__ill" src="/img/market/mortgages.svg" alt="" width="379" height="182" loading="lazy"><div class="mcard__text"><h3 class="h-s">Mortgages</h3><p class="body-m o70">Financing from your partner banks, right in the cart.</p></div></article>
+    <article class="mcard slider__item"><img class="mcard__ill" src="/img/market/insurance.svg" alt="" width="379" height="182" loading="lazy"><div class="mcard__text"><h3 class="h-s">Insurance</h3><p class="body-m o70">Home insurance, chosen alongside the apartment.</p></div></article>
+    <article class="mcard slider__item"><img class="mcard__ill" src="/img/market/furniture.svg" alt="" width="379" height="182" loading="lazy"><div class="mcard__text"><h3 class="h-s">Furniture</h3><p class="body-m o70">Sofas, beds and tables from partner brands, placed right in the room.</p></div></article>
+    <article class="mcard slider__item"><img class="mcard__ill" src="/img/market/kitchens.svg" alt="" width="379" height="182" loading="lazy"><div class="mcard__text"><h3 class="h-s">Kitchens</h3><p class="body-m o70">Appliances and kitchen upgrades, priced live in the cart.</p></div></article>
+    <article class="mcard slider__item"><img class="mcard__ill" src="/img/market/interior.svg" alt="" width="379" height="182" loading="lazy"><div class="mcard__text"><h3 class="h-s">Interior design</h3><p class="body-m o70">Design services that turn a bare apartment into a finished home.</p></div></article>
+    <article class="mcard slider__item"><img class="mcard__ill" src="/img/market/storage.svg" alt="" width="379" height="182" loading="lazy"><div class="mcard__text"><h3 class="h-s">Storage and parking</h3><p class="body-m o70">A storage unit and a parking space, reserved with the apartment.</p></div></article>
+  </div>
+  <div class="dots" data-dots-for="market-slider" aria-hidden="true"><span class="is-active"></span><span></span><span></span><span></span><span></span><span></span></div>
+  <a class="btn btn--secondary" href="#" data-reveal>Explore marketplace</a>
+</section>
+
+<!-- ================= AI Assistant (Figma 110:87849, mobile 160:1486) · Dark ================= -->
+<section class="sec ai dark" id="ai" aria-labelledby="ai-title">
+  <div class="sechead" data-reveal>
+    <span class="chip chip--dark">Sell more efficiently</span>
+    <h2 class="h-l" id="ai-title">AI-assisted leads</h2>
+    <p class="body-m o70 sechead__lead">Buying a home raises hundreds of questions, and most of them come after office hours. AI assistants answer them on the spot, and turn every answer into insight for your team.</p>
+  </div>
+  <div class="ai__row">
+    <article class="aicard" data-reveal>
+      <div class="aichat" aria-hidden="true">
+        <div class="aichat__head"><span class="orb orb--28"><canvas data-compound="orb" data-speed="6"></canvas></span><span class="aichat__title"><span class="jk">NYRYN Assistant</span><span class="o50">Buyer · 11:04 p.m.</span></span></div>
+        <div class="aichat__msgs">
+          <p class="aichat__q">Can I add a second parking space?</p>
+          <div class="aichat__a">
+            <span class="orb orb--24"><canvas data-compound="orb" data-speed="6"></canvas></span>
+            <div class="aichat__content">
+              <p class="aichat__p">Yes, two spaces are still free in the garage:</p>
+              <ul class="aichat__list"><li><span>P-14&nbsp; ·&nbsp; Level −1 · Next to the lift</span><span>€25,000</span></li><li><span>P-22&nbsp; ·&nbsp; Level −1 · EV charging</span><span>€35,000</span></li></ul>
+            </div>
+          </div>
+        </div>
+        <div class="aichat__foot"><div class="aichat__input"><span class="o40">Ask anything…</span><span class="send"><img src="/img/ai/i-send.svg" alt="" width="14" height="14"></span></div></div>
+      </div>
+      <div class="aicard__text"><h3 class="h-m">Buyers</h3><p class="body-m o70">Restyle rooms, explore the area, compare apartments. Get answers in any language.</p></div>
+    </article>
+    <div class="ai__orb" aria-hidden="true">
+      <span class="ai__glow"><canvas data-compound="orb" data-speed="6"></canvas></span>
+      <span class="ai__ball"><canvas data-compound="orb" data-speed="6" data-params='{"phase":0.348}'></canvas></span>
+      <img class="ai__symbol" src="/img/ai/symbol.svg" alt="" width="32" height="26">
+    </div>
+    <article class="aicard" data-reveal>
+      <div class="aichat" aria-hidden="true">
+        <div class="aichat__head"><span class="orb orb--28"><canvas data-compound="orb" data-speed="6"></canvas></span><span class="aichat__title"><span class="jk">NYRYN Assistant</span><span class="o50">Sales team · 8:12 a.m.</span></span></div>
+        <div class="aichat__msgs">
+          <p class="aichat__q">Who is closest to reserving in Tower B?</p>
+          <div class="aichat__a">
+            <span class="orb orb--24"><canvas data-compound="orb" data-speed="6"></canvas></span>
+            <div class="aichat__content">
+              <p class="aichat__p">Closest to reserving this week:</p>
+              <ul class="aichat__list"><li><span>Anna Kowalski&nbsp; ·&nbsp; London · B22H</span><span class="lvl"><i></i><i></i><i></i><i></i><i></i></span></li><li><span>Marek Szabo&nbsp; ·&nbsp; Vienna · B23A</span><span class="lvl"><i></i><i></i><i></i><i></i><i class="off"></i></span></li></ul>
+            </div>
+          </div>
+        </div>
+        <div class="aichat__foot"><div class="aichat__input"><span class="o40">Ask anything…</span><span class="send"><img src="/img/ai/i-send.svg" alt="" width="14" height="14"></span></div></div>
+      </div>
+      <div class="aicard__text"><h3 class="h-m">Teams</h3><p class="body-m o70">Learn what buyers want and what they ask about. Get insights, predictions and suggestions.</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= Case studies (Figma 110:87955, mobile 160:1502) ================= -->
+<section class="sec cases" id="cases" aria-labelledby="cases-title">
+  <div class="sechead sechead--left" data-reveal>
+    <span class="chip">Case studies</span>
+    <h2 class="h-l" id="cases-title">From 40 units to 1,000, <br>already selling on NYRYN</h2>
+    <p class="body-m o70 sechead__lead">Hundreds of projects around the globe are already <br>selling through Nyryn. And yours?</p>
+  </div>
+  <div class="cases__grid slider" id="cases-slider" data-reveal-stagger>
+    <a class="case case--l slider__item" href="#">
+      <img class="case__img" src="/img/cases/skypark.webp" alt="Sky Park towers in Bratislava" width="1600" height="1240" loading="lazy">
+      <span class="case__top"><span class="chip chip--sm">1048 units</span><span class="case__arrow"><img src="/img/icons/arrow-up-right.svg" alt="" width="18" height="18"></span></span>
+      <span class="case__bottom"><span class="h-m">Sky Park</span><span class="body-s">Penta Real Estate · Bratislava</span></span>
+    </a>
+    <a class="case slider__item" href="#">
+      <img class="case__img" src="/img/cases/florian.webp" alt="Florian Residence" width="800" height="800" loading="lazy">
+      <span class="case__top"><span class="chip chip--sm">73 units</span><span class="case__arrow"><img src="/img/icons/arrow-up-right.svg" alt="" width="18" height="18"></span></span>
+      <span class="case__bottom"><span class="h-s">Florian Residence</span><span class="body-s">ALTO Real Estate · Bratislava</span></span>
+    </a>
+    <a class="case slider__item" href="#">
+      <img class="case__img" src="/img/cases/palma.webp" alt="Palma" width="800" height="800" loading="lazy">
+      <span class="case__top"><span class="chip chip--sm">270 units</span><span class="case__arrow"><img src="/img/icons/arrow-up-right.svg" alt="" width="18" height="18"></span></span>
+      <span class="case__bottom"><span class="h-s">Palma</span><span class="body-s">Corwin · Bratislava</span></span>
+    </a>
+  </div>
+  <div class="dots" data-dots-for="cases-slider" aria-hidden="true"><span class="is-active"></span><span></span><span></span></div>
+  <a class="btn btn--secondary" href="#" data-reveal>All projects</a>
+</section>
+
+<!-- ================= Numbers (Figma 110:87991, mobile 160:1524) ================= -->
+<section class="sec sec--mist numbers" id="numbers" aria-labelledby="numbers-title">
+  <div class="numbers__head" data-reveal>
+    <h2 class="h-l" id="numbers-title">Optimize, grow, accelerate</h2>
+    <p class="body-m o70">A proven tool for real estate developers, measured on live projects.</p>
+  </div>
+  <div class="stats slider" id="stats-slider" data-reveal-stagger>
+    <div class="stat slider__item"><p class="display" data-count="40">40</p><p class="label-l stat__label">days to go live</p><p class="body-m o70">With good documentation, your project can be live on Nyryn in 2 months.</p></div>
+    <div class="stat slider__item"><p class="display">2×</p><p class="label-l stat__label">longer exploring</p><p class="body-m o70">Buyers spend about twice as long exploring projects as on an average website.</p></div>
+    <div class="stat slider__item"><p class="display" data-count="86">86</p><p class="label-l stat__label">projects live</p><p class="body-m o70">Projects in 12 countries already<br class="br-d"> sell on Nyryn.</p></div>
+  </div>
+  <div class="dots" data-dots-for="stats-slider" aria-hidden="true"><span class="is-active"></span><span></span><span></span></div>
+  <div class="clients">
+    <p class="label-l">Our clients</p>
+    <div class="marquee" aria-label="Client logos">
+      <div class="marquee__track">
+        <span class="logo-box"><img src="/img/logos/l1.svg" alt="Client logo" width="88" height="16"></span>
+        <span class="logo-box"><img src="/img/logos/l2.svg" alt="ALTO Real Estate" width="72" height="20"></span>
+        <span class="logo-box"><img src="/img/logos/l3.svg" alt="Cresco Real Estate" width="59" height="20"></span>
+        <span class="logo-box"><img src="/img/logos/l4.svg" alt="Client logo" width="60" height="32"></span>
+        <span class="logo-box"><img src="/img/logos/l5.svg" alt="Client logo" width="81" height="25"></span>
+        <span class="logo-box"><img src="/img/logos/l6.svg" alt="Client logo" width="70" height="26"></span>
+        <span class="logo-box"><img src="/img/logos/l7.svg" alt="Client logo" width="60" height="17"></span>
+        <span class="logo-box"><img src="/img/logos/l8.svg" alt="Client logo" width="88" height="13"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Integration (Figma 110:88088, mobile 160:1541) ================= -->
+<section class="sec integ" id="integration" aria-labelledby="integ-title">
+  <div class="integ__row">
+    <div class="integ__text" data-reveal>
+      <span class="chip">Integration</span>
+      <h2 class="h-m" id="integ-title">NYRYN plugs into the tools you already use</h2>
+      <p class="body-m o70">Nyryn works with your website, your CRM and your analytics accounts. It lives in the cloud, with no extra hardware. And you manage it yourself, without waiting on IT for every change.</p>
+      <a class="btn btn--secondary" href="#">How it works</a>
+    </div>
+    <div class="integ__vis" aria-hidden="true" data-reveal>
+      <div class="ipanel">
+        <div class="ipanel__head"><span class="tp__t"><b>Integrations</b><i>Skypark · 5 of 6 connected</i></span><span class="pill pill--um">Cloud · no hardware</span></div>
+        <p class="irow"><span class="irow__ic irow__ic--um"><img src="/img/integ/www.svg" alt="" width="16" height="16"></span><span class="tp__t"><b>Website</b><i>Embedded on skypark.com</i></span><span class="pill pill--te"><img src="/img/integ/check-teal.svg" alt="" width="12" height="12">Connected</span></p>
+        <p class="irow"><span class="irow__ic irow__ic--te"><img src="/img/integ/user-square.svg" alt="" width="16" height="16"></span><span class="tp__t"><b>CRM</b><i>New leads sync instantly</i></span><span class="pill pill--te"><img src="/img/integ/check-teal.svg" alt="" width="12" height="12">Connected</span></p>
+        <p class="irow"><span class="irow__ic irow__ic--vi"><img src="/img/integ/stats-report.svg" alt="" width="16" height="16"></span><span class="tp__t"><b>Analytics</b><i>Visits and events tracked</i></span><span class="pill pill--te"><img src="/img/integ/check-teal.svg" alt="" width="12" height="12">Connected</span></p>
+        <p class="irow"><span class="irow__ic irow__ic--um"><img src="/img/integ/megaphone.svg" alt="" width="16" height="16"></span><span class="tp__t"><b>Ads</b><i>Reservations sent as conversions</i></span><span class="pill pill--te"><img src="/img/integ/check-teal.svg" alt="" width="12" height="12">Connected</span></p>
+        <p class="irow"><span class="irow__ic irow__ic--te"><img src="/img/integ/calendar.svg" alt="" width="16" height="16"></span><span class="tp__t"><b>Calendar</b><i>Viewings booked by buyers</i></span><span class="pill pill--te"><img src="/img/integ/check-teal.svg" alt="" width="12" height="12">Connected</span></p>
+        <p class="irow"><span class="irow__ic irow__ic--vi"><img src="/img/integ/mail.svg" alt="" width="16" height="16"></span><span class="tp__t"><b>Email</b><i>Offers sent in the buyer’s language</i></span><span class="mbtn mbtn--primary mbtn--xs">Connect</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA (Figma 119:1041) ================= -->
+<section class="cta" id="cta" aria-labelledby="cta-title">
+  <div class="cta__bg" aria-hidden="true"><canvas data-compound="cta"></canvas></div>
+  <div class="cta__in" data-reveal>
+    <h2 class="h-xl" id="cta-title">A new era of real estate <br>e-commerce is here</h2>
+    <p class="body-m o70 cta__lead">Open your projects to the world, earn where you couldn't before, and reinvent how you sell.</p>
+    <a class="btn btn--primary" href="#">Get a quote</a>
+    <p class="body-s o70 cta__note">Tell us about your project. You'll get a price and a plan for getting the most out of it, even if you go another way.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= Footer (Figma 119:1102, mobile 160:1549) · Dark ================= -->
+<footer class="footer dark" id="footer">
+  <div class="footer__row">
+    <nav class="footer__nav" aria-label="Footer">
+      <a class="fnav" href="#"><span>Platform</span><span class="fnav__arrow"><img src="/img/footer/arrow-right.svg" alt="" width="18" height="18"></span></a>
+      <a class="fnav" href="#"><span>Teams</span><span class="fnav__arrow"><img src="/img/footer/arrow-right.svg" alt="" width="18" height="18"></span></a>
+      <a class="fnav" href="#"><span>How it works</span><span class="fnav__arrow"><img src="/img/footer/arrow-right.svg" alt="" width="18" height="18"></span></a>
+      <a class="fnav" href="#"><span>About</span><span class="fnav__arrow"><img src="/img/footer/arrow-right.svg" alt="" width="18" height="18"></span></a>
+      <a class="fnav" href="#"><span>Projects</span><span class="fnav__arrow"><img src="/img/footer/arrow-right.svg" alt="" width="18" height="18"></span></a>
+      <a class="fnav" href="#"><span>News</span><span class="fnav__arrow"><img src="/img/footer/arrow-right.svg" alt="" width="18" height="18"></span></a>
+    </nav>
+    <div class="footer__contact">
+      <div class="footer__brand">
+        <img src="/img/footer/logo-white.svg" alt="NYRYN" width="157" height="40">
+        <p class="body-l o70">The e-commerce platform for off-plan real estate.</p>
+        <span class="livechip"><img src="/img/footer/dot.svg" alt="" width="32" height="32"><span class="label-m">Still selling</span><span class="body-s o70" id="local-time">11:04 p.m. your time</span></span>
+      </div>
+      <div class="footer__addr">
+        <a class="h-s" href="mailto:hello@nyryn.com">hello@nyryn.com</a>
+        <p class="body-m o70">+421 2 000 000 00<br class="br-keep">Bratislava, Slovakia</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bar">
+    <div class="footer__legal body-s"><span class="o50">© 2026 NYRYN</span><a class="o50" href="#">Privacy</a><a class="o50" href="#">Cookies</a><a class="o50" href="#">Terms</a></div>
+    <div class="footer__end">
+      <div class="socials">
+        <a href="#" aria-label="LinkedIn"><img src="/img/footer/linkedin.svg" alt="" width="20" height="20"></a>
+        <a href="#" aria-label="Instagram"><img src="/img/footer/instagram.svg" alt="" width="20" height="20"></a>
+        <a href="#" aria-label="YouTube"><img src="/img/footer/youtube.svg" alt="" width="20" height="20"></a>
+      </div>
+      <p class="body-s o70"><a href="#" lang="en">EN</a> / <a href="#" lang="sk">SK</a></p>
+    </div>
+  </div>
+</footer>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

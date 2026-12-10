@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="580" height="580" viewBox="0 0 580 580" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Clock ticks (12 h)">
+<line id="Divider" opacity="0.35" x1="289.25" y1="11.25" x2="289.25" y2="0.75" stroke-width="1.5" stroke-linecap="round" stroke="#1A1E31"/>
+<line id="Divider_2" opacity="0.2" x1="431.725" y1="43.0242" x2="433.975" y2="39.1271" stroke-width="1.5" stroke-linecap="round" stroke="#1A1E31"/>
+<line id="Divider_3" opacity="0.2" x1="536.226" y1="146.975" x2="540.123" y2="144.725" stroke-width="1.5" stroke-linecap="round" stroke="#1A1E31"/>
+<line id="Divider_4" opacity="0.35" x1="568.75" y1="289.25" x2="579.25" y2="289.25" stroke-width="1.5" stroke-linecap="round" stroke="#1A1E31"/>
+<line id="Divider_5" opacity="0.2" x1="536.976" y1="431.725" x2="540.873" y2="433.975" stroke-width="1.5" stroke-linecap="round" stroke="#1A1E31"/>
+<line id="Divider_6" opacity="0.2" x1="433.025" y1="536.226" x2="435.275" y2="540.123" stroke-width="1.5" stroke-linecap="round" stroke="#1A1E31"/>
+<line id="Divider_7" opacity="0.35" x1="290.75" y1="568.75" x2="290.75" y2="579.25" stroke-width="1.5" stroke-linecap="round" stroke="#1A1E31"/>
+<line id="Divider_8" opacity="0.2" x1="148.275" y1="536.976" x2="146.025" y2="540.873" stroke-width="1.5" stroke-linecap="round" stroke="#1A1E31"/>
+<line id="Divider_9" opacity="0.2" x1="43.7743" y1="433.025" x2="39.8772" y2="435.275" stroke-width="1.5" stroke-linecap="round" stroke="#1A1E31"/>
+<line id="Divider_10" opacity="0.35" x1="11.25" y1="290.75" x2="0.75" y2="290.75" stroke-width="1.5" stroke-linecap="round" stroke="#1A1E31"/>
+<line id="Divider_11" opacity="0.2" x1="43.0243" y1="148.275" x2="39.1272" y2="146.025" stroke-width="1.5" stroke-linecap="round" stroke="#1A1E31"/>
+<line id="Divider_12" opacity="0.2" x1="146.975" y1="43.7742" x2="144.725" y2="39.8771" stroke-width="1.5" stroke-linecap="round" stroke="#1A1E31"/>
+</g>
+</svg>
