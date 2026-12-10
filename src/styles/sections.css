@@ -137,7 +137,8 @@
 .statement { position: relative; height: 320vh; background: var(--mist); }
 .statement__pin { position: sticky; top: 0; height: 100vh; overflow: hidden; display: grid; place-items: center; }
 .statement__bg { position: absolute; inset: 0; background: var(--ink); opacity: var(--dark, 0); }
-.statement__frame { position: relative; width: 1280px; height: 832px; flex: none; transform: scale(var(--fit, 1)); }
+/* centred absolutely: as a grid item taller than the pin it was aligned to the top, pushing the chips below the fold */
+.statement__frame { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: 1280px; height: 832px; flex: none; transform: scale(var(--fit, 1)); }
 .statement__frame { --cs: 600px; }
 .statement__clock { position: absolute; left: calc(50% - var(--cs) / 2); top: 100px; width: var(--cs); height: var(--cs); }
 .statement__clockui { position: absolute; inset: 0; opacity: calc(1 - var(--dark, 0)); }

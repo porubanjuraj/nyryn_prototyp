@@ -6,7 +6,7 @@
 
 /* Desktop: the whole page scales with the viewport (1280 = 16px root), 0.8×–1.5×. Below 1024: mobile layout, 16px root. */
 html { font-size: 16px; -webkit-text-size-adjust: 100%; }
-@media (min-width: 1024px) { html { font-size: clamp(12.8px, calc(var(--vw, 100vw) * 0.0125), 24px); } }
+@media (min-width: 1024px) { html { font-size: clamp(12.8px, calc(var(--vw, 100vw) * 0.0125), 40px); } }
 
 *, *::before, *::after { box-sizing: border-box; }
 html, body { margin: 0; }
