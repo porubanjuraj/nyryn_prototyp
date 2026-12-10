@@ -308,7 +308,7 @@
 .aicard .aichat { flex: none; background: #ffffff0d; border-color: #ffffff1a; color: #fff; }
 .aicard .aichat__list li { background: #ffffff0d; }
 .aicard .aichat__input { background: #ffffff0d; border-color: #ffffff1a; }
-.aicard__text { display: flex; flex-direction: column; gap: 16px; padding: 32px; }
+.aicard__text { display: flex; flex-direction: column; gap: 16px; padding: 32px 8px; }   /* + the card’s 24 = 32 from the edge, as in Figma */
 .lvl { display: flex; gap: 3px; }
 .lvl i { width: 4px; height: 12px; border-radius: 2px; background: var(--um-mid); box-shadow: 0 0 6px var(--um-glow); }
 .lvl i.off { background: #ffffff26; box-shadow: none; }

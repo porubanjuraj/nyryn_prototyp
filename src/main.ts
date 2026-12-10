@@ -4,12 +4,14 @@ import "./styles/sections.css";
 import "./styles/mobile.css";
 import "./styles/motion.css";
 import "./styles/story-ui.css";
+import "./styles/market-ill.css";
 import { initCompound } from "./lib/compound";
 import { initHero } from "./hero";
 import { initStory } from "./story";
 import { initStatement } from "./statement";
 import { initMotion } from "./motion";
 import { initPlay } from "./play";
+import { initMarketIll } from "./market-ill";
 import { initHeader, initReveal, initSliders, initTabs, initLocalTime, initMarquee, initSmoothScroll } from "./ui";
 
 // --vw without the scrollbar (desktop scaling), and a reload when the layout switches between mobile and desktop
@@ -26,6 +28,7 @@ setVw();
 initMarquee();
 initMotion();
 initPlay();
+initMarketIll();
 initSmoothScroll();
 initHeader();
 initHero();
