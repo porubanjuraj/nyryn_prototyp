@@ -98,7 +98,7 @@ i { font-style: normal; }
 .logo { display: block; width: 126px; height: 32px; background: url("/img/logo-wordmark.svg") center/contain no-repeat; }
 .header__logo { flex: 1 0 0; margin-left: 12px; background-position: left center; }
 .header__nav { display: flex; align-items: stretch; padding: 4px 8px; background: var(--surface); border-radius: 9999px; }
-.navlink { display: flex; align-items: center; padding: 12px 16px; border-radius: 9999px; font-size: 16px; line-height: .95; white-space: nowrap; transition: background-color .2s; }
+.navlink { display: flex; align-items: center; padding: 12px 16px; border-radius: 9999px; font-size: 14px; line-height: .95; white-space: nowrap; transition: background-color .2s; }
 .navlink:hover { background: var(--mist); }
 .navlink.is-active { background: var(--um-base); color: var(--um-accent); }
 .header__end { flex: 1 0 0; display: flex; align-items: center; justify-content: flex-end; gap: 16px; padding-left: 12px; height: 44px; }
